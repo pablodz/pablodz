@@ -5,10 +5,10 @@
 🎯 Making things happen.  
 
 ## 🛠️ Experience
-- **Backend (6+ yrs)** – Python / Golang | Microservices + gRPC  
+- **Backend (7+ yrs)** – Python / Golang | Microservices + gRPC  
 - **Data Science & Analytics (4+ yrs)**  
-- **DevOps / MLOps (4+ yrs)**  
-- **Frontend (3+ yrs)** – Vue.js / Nuxt.js  
+- **DevOps / MLOps (5+ yrs)**  
+- **Frontend (4+ yrs)** – Vue.js / Nuxt.js  
 
 💡 Professional + personal experience:  
 Python (9+ yrs), Golang (5+ yrs), JavaScript (3+ yrs)  
